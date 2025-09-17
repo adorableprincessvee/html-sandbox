@@ -1,0 +1,12 @@
+#  These are the files dat wont track
+
+tempfile.html
+*.png
+
+animals
+
+log[0-9]*  
+# or
+# log*
+
+# tracked.html
